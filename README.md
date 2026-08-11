@@ -9,11 +9,6 @@ I'm building practical experience across cloud infrastructure, automation, and t
 - interested in: cloud architecture, infrastructure as code, and practical automation
 - outside of work: mechanical keyboards, 3D printing, and creating tech content
 
-## selected work
-
-### [rmz.studio](https://rustyrmz.github.io)
-
-A personal tech site and interactive typing experience built with HTML, CSS, and JavaScript.
 
 ## what i'm building next
 
